@@ -21,7 +21,10 @@
 
 > 文 / [IcyDesert](https://github.com/IcyDesert)，2026-01
 
-<!-- TOML-ITEM: id="item-关于考试-2" -->
+## 学习建议
+<!-- TOML-SECTION: title="学习建议" -->
+
+<!-- TOML-ITEM: id="item-学习建议-1" -->
 
 这门课没有小作业，复习难度颇大，建议参照往年题、多看 PPT 例题。
 
