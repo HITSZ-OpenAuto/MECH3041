@@ -27,6 +27,9 @@ content = """
 """
 author = { name = "IcyDesert", link = "https://github.com/IcyDesert", date = "2026-01" }
 
+[[sections]]
+title = "学习建议"
+
 [[sections.items]]
 content = "这门课没有小作业，复习难度颇大，建议参照往年题、多看 PPT 例题。"
 author = { name = "IcyDesert", link = "https://github.com/IcyDesert", date = "2026-01" }
